@@ -623,4 +623,8 @@ align-items: center;
   }
 }
 
+#nl-badge-frame {
+  display: none !important;
+}
+
 /* ////////////// END ////////////// */

@@ -90,3 +90,7 @@ textarea {
 .navbar a.active {
   background-color: var(--active);
 }
+
+#nl-badge-frame {
+  display: none !important;
+}
